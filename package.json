@@ -1,0 +1,24 @@
+{
+  "private": true,
+  "type": "module",
+  "name": "resend-ai-support-inbox",
+  "scripts": {
+    "db:schema": "neon psql -- -f schema.sql",
+    "deploy": "neon deploy --env .env.local",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@neon/ai-sdk-provider": "^1.7.0",
+    "@neon/config": "^1.14.16",
+    "@neon/functions": "^0.11.0",
+    "ai": "^7.0.184",
+    "aws4fetch": "^1.0.20",
+    "pg": "^8.23.1",
+    "resend": "^6.41.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "@types/pg": "^8.23.1",
+    "typescript": "^7.0.2"
+  }
+}
